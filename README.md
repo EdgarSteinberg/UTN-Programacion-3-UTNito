@@ -1,5 +1,5 @@
 <h1>
-  <img src="./images/utnito-logo.svg" alt="UTNito logo" width="40" align="left" style="margin-right:10px;" />
+ 
   Programming III - UTN | UTNito Course Project
 </h1>
 
